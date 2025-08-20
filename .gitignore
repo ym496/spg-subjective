@@ -1,0 +1,4 @@
+.env
+.venv/
+history.db
+notes/
