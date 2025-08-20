@@ -10,8 +10,8 @@ This tool works by first processing SPG course's [notes](https://drive.google.co
 ### 1\. Clone the Repository
 
 ```bash
-git clone <your-repository-url>
-cd <repository-name>
+git clone git@github.com:ym496/spg-subjective.git 
+cd spg-subjective 
 ```
 
 ### 2\. Create and Activate a Virtual Environment
